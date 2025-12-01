@@ -1,0 +1,7 @@
+# Node projects
+scns-backend/node_modules
+scns-frontend/node_modules
+scns-backend/.env
+scns-frontend/.env
+.env
+.DS_Store
